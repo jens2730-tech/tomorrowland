@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#113322"/>
+      <stop offset="100%" stop-color="#030604"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7cff6b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7cff6b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGlow)"/>
+  <g opacity="0.9">
+    <polygon points="400,40 420,40 620,600 300,600" fill="url(#beam)"/>
+    <polygon points="400,40 414,40 180,600 20,600" fill="url(#beam)" opacity="0.7"/>
+    <polygon points="400,40 430,40 760,600 520,600" fill="url(#beam)" opacity="0.6"/>
+    <polygon points="400,40 408,40 430,600 340,600" fill="url(#beam)" opacity="0.9"/>
+  </g>
+  <circle cx="400" cy="42" r="10" fill="#d6ffbf"/>
+  <circle cx="400" cy="42" r="30" fill="#7cff6b" opacity="0.35"/>
+  <!-- crowd silhouette -->
+  <g fill="#020403">
+    <path d="M0,520 Q100,490 200,512 T400,500 T600,515 T800,498 L800,600 L0,600 Z"/>
+    <rect x="260" y="430" width="10" height="100" rx="5"/>
+    <circle cx="265" cy="425" r="11"/>
+    <rect x="470" y="410" width="10" height="120" rx="5"/>
+    <circle cx="475" cy="405" r="11"/>
+  </g>
+</svg>
