@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgPink" cx="55%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#3a1030"/>
+      <stop offset="100%" stop-color="#05020a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgPink)"/>
+
+  <!-- firework bursts -->
+  <g stroke="#ff8fd6" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <g transform="translate(260,180)">
+      <line x1="0" y1="0" x2="0" y2="-60"/>
+      <line x1="0" y1="0" x2="42" y2="-42"/>
+      <line x1="0" y1="0" x2="60" y2="0"/>
+      <line x1="0" y1="0" x2="42" y2="42"/>
+      <line x1="0" y1="0" x2="0" y2="60"/>
+      <line x1="0" y1="0" x2="-42" y2="42"/>
+      <line x1="0" y1="0" x2="-60" y2="0"/>
+      <line x1="0" y1="0" x2="-42" y2="-42"/>
+    </g>
+  </g>
+  <g stroke="#ffd166" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <g transform="translate(540,120) scale(0.7)">
+      <line x1="0" y1="0" x2="0" y2="-60"/>
+      <line x1="0" y1="0" x2="42" y2="-42"/>
+      <line x1="0" y1="0" x2="60" y2="0"/>
+      <line x1="0" y1="0" x2="42" y2="42"/>
+      <line x1="0" y1="0" x2="0" y2="60"/>
+      <line x1="0" y1="0" x2="-42" y2="42"/>
+      <line x1="0" y1="0" x2="-60" y2="0"/>
+      <line x1="0" y1="0" x2="-42" y2="-42"/>
+    </g>
+  </g>
+
+  <!-- sparks -->
+  <g fill="#ffe3f4">
+    <circle cx="260" cy="180" r="5"/>
+    <circle cx="300" cy="150" r="3"/>
+    <circle cx="220" cy="140" r="3"/>
+    <circle cx="540" cy="120" r="4"/>
+    <circle cx="150" cy="260" r="2.5"/>
+    <circle cx="650" cy="220" r="2.5"/>
+  </g>
+
+  <!-- crowd silhouette -->
+  <g fill="#020103">
+    <path d="M0,520 Q100,495 200,515 T400,505 T600,518 T800,500 L800,600 L0,600 Z"/>
+    <rect x="330" y="440" width="10" height="90" rx="5"/>
+    <circle cx="335" cy="435" r="11"/>
+  </g>
+</svg>
