@@ -1,29 +1,11 @@
-/* =========================================================
-   TOMORROWLAND — PROJECT 2
-   One stylesheet shared by all three pages:
-   index.html (Home), lineup.html (Lineup), tickets.html (Tickets/FAQ)
-
-   HOW THIS FILE IS ORGANIZED (read top to bottom):
-   1. Fonts + CSS variables (colors, spacing)
-   2. Reset / base styles
-   3. Reusable pieces: buttons, section titles
-   4. Navigation bar (same on every page)
-   5. Home page hero + lineup strip + ticket cards
-   6. Lineup page (search bar, day tabs, artist carousel)
-   7. Tickets page (ticket header + FAQ accordion)
-   8. Footer (same on every page)
-   9. Small responsive tweaks
-   ========================================================= */
-
-/* ---------- 1. Fonts + variables ---------- */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
   --black: #0a0a0f;
-  --dark-bg: #0d0710;        /* near-black purple used behind hero sections */
+  --dark-bg: #0d0710;        
   --dark-bg-2: #15091f;
   --white: #ffffff;
-  --muted: #b9b4c2;          /* light grey text on dark backgrounds */
+  --muted: #b9b4c2;          
   --accent-green: #7cff6b;
   --accent-pink: #ff8fd6;
   --accent-gold: #ffcf7a;
@@ -182,7 +164,7 @@ ul {
   text-align: center;
   background-image:
     linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.6)),
-    url('../images/hero-crowd.svg');
+    url('hero-crowd.svg');
   background-size: cover;
   background-position: center;
   padding: 60px 20px;
